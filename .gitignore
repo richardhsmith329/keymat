@@ -1,0 +1,6 @@
+# Throwaway files: keep the folder, ignore its contents
+temp/*
+!temp/.gitkeep
+__pycache__/
+*.pyc
+.venv/
